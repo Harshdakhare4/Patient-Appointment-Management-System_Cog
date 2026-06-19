@@ -13,8 +13,14 @@ import java.time.LocalDate;
 @Data
 public class Patient {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+	@Id
+	@GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "six_digit_gen")
+	@SequenceGenerator(
+	    name = "six_digit_gen",
+	    sequenceName = "six_digit_seq",
+	    initialValue = 100000,
+	    allocationSize = 1
+	)
     private Long patientId;
 
     private String name;

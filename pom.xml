@@ -37,7 +37,7 @@
             <scope>runtime</scope>
         </dependency>
 
-        <!-- ✅ Lombok — ONLY ONCE -->
+        
         <dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>

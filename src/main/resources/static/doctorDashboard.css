@@ -20,6 +20,57 @@
     --transition-subtle: all 0.2s ease;
     --transition-fluid: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
     --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+	
+	/* ===== Navbar Base Styles ===== */
+	.navbar-brand { 
+	  font-weight: 700; 
+	  color: #1a56db !important; 
+	  font-size: 1.4rem; 
+	}
+
+	/* ===== Profile Dropdown Trigger Pill ===== */
+	.profile-dropdown-toggle {
+	  cursor: pointer;
+	  padding: 6px 12px;
+	  border-radius: 50px;
+	  background-color: #f8fafc;
+	  border: 1px solid #e2e8f0;
+	  transition: all 0.2s ease-in-out;
+	}
+
+	.profile-dropdown-toggle:hover {
+	  background-color: #f1f5f9;
+	  border-color: #cbd5e1;
+	}
+
+	/* ===== The Dropdown Menu Wrapper ===== */
+	.dropdown-menu {
+	  border: 1px solid #e2e8f0;
+	  box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05), 0 8px 10px -6px rgba(0,0,0,0.05);
+	  border-radius: 12px;
+	  padding: 6px;
+	  margin-top: 8px !important; /* Spacing below the avatar button */
+	}
+
+	/* ===== Individual Menu Options ===== */
+	.dropdown-item {
+	  font-size: 0.85rem;
+	  padding: 10px 16px;
+	  font-weight: 500;
+	  border-radius: 8px;
+	  color: #334155;
+	  transition: background-color 0.15s ease;
+	}
+
+	.dropdown-item:hover {
+	  background-color: #f1f5f9;
+	}
+
+	/* ===== Logout Danger Button Hover ===== */
+	.dropdown-item.text-danger:hover {
+	  background-color: #fee2e2 !important;
+	  color: #dc2626 !important;
+	}
 }
  
 /* ===== 🟢 ADVANCED ANIMATION TIMELINES ===== */

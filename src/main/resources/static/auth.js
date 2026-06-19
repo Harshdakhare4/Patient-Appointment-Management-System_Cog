@@ -1,8 +1,8 @@
 const BASE_URL = 'http://localhost:8081/api';
 
-// ═══════════════════════════════════════
+
 //  AUTH UTILITIES
-// ═══════════════════════════════════════
+
 
 function getLoggedInUser() {
   return JSON.parse(localStorage.getItem('user'));
@@ -45,7 +45,7 @@ async function authFetch(url, options = {}) {
     const res = await fetch(url, options);
 
     if (res.status === 401 || res.status === 403) {
-      console.warn('Session invalidated or context rejected by server.');
+      console.warn('Session invalidated.');
       localStorage.clear();
       window.location.href = 'login.html';
       return;
@@ -58,9 +58,9 @@ async function authFetch(url, options = {}) {
   }
 }
 
-// ═══════════════════════════════════════
+
 //  REGISTER — Dynamic Fields
-// ═══════════════════════════════════════
+
 
 const roleSelect = document.getElementById('role');
 const extraFields = document.getElementById('extraFields');
@@ -238,7 +238,7 @@ if (loginForm) {
 
           // Unified system synchronization tags
           localStorage.setItem('user', JSON.stringify(userData));
-          localStorage.setItem('token', userData.token || 'mock_session_token_string');
+          //localStorage.setItem('token', userData.token || 'mock_session_token_string');
 
           // Normalization bridge mappings for multi-role structures
           if (userRole === 'DOCTOR') {
@@ -255,11 +255,11 @@ if (loginForm) {
               endTime:        userData.endTime || userData.end,
               availability:   userData.availability
             };
-            localStorage.setItem('loggedInDoctor', JSON.stringify(formattedDoctor));
+            //localStorage.setItem('loggedInDoctor', JSON.stringify(formattedDoctor));
           } 
-          else if (userRole === 'PATIENT') {
-            localStorage.setItem('loggedInPatient', JSON.stringify(userData));
-          } 
+          //else if (userRole === 'PATIENT') {
+            //localStorage.setItem('loggedInPatient', JSON.stringify(userData));
+          //} 
           else if (userRole === 'ADMIN') {
             localStorage.setItem('loggedInAdmin', JSON.stringify(userData));
           }
